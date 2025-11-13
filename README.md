@@ -20,7 +20,7 @@ Run both scripts in order:
 python 0_unpack_samples.py
 ```
 
-This extracts tar archives from sample folders in `data/samples/`.
+This script automatically processes **all sample folders** found in `data/samples/`. Simply place any number of sample folders (each containing `.tar` files) in the `data/samples/` directory, and the script will extract all tar archives from every sample folder.
 
 ### Step 2: Create B-mode Images
 
@@ -28,7 +28,9 @@ This extracts tar archives from sample folders in `data/samples/`.
 python 1_create_bmode_images.py
 ```
 
-This generates B-mode images from the extracted RF data and saves them in `bmode_images/` folders.
+This script automatically processes **all extracted folders** (`*_extracted`) found across all sample folders. It generates B-mode images from the extracted RF data and saves them in `bmode_images/` folders within each extracted directory.
+
+**Important:** Both scripts automatically handle an unlimited number of samples. Just add your sample folders to `data/samples/` and run the scripts - they will process everything automatically.
 
 ## Notes
 
