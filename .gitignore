@@ -19,24 +19,16 @@ dist/
 build/
 *.egg-info/
 
-# Data - ignore specific file types but keep directory structure
-*.raw
-*.npy
-*.dcm
-*.tar
-*.lzo
-*.yml
-*.yaml
-raw_*_extracted/
-
-# Keep specific folders
-!data/
-!data/ROIs/
-!data/phantom/
-!data/samples/
-!data/samples/UKDCEUS030/
-!data/samples/UKDCEUS034/
-!data/samples/UKDCEUS035/
+# Data - allow data folder contents to be tracked
+# Uncomment below to ignore data files (not recommended if you want to push data folder)
+# *.raw
+# *.npy
+# *.dcm
+# *.tar
+# *.lzo
+# *.yml
+# *.yaml
+# raw_*_extracted/
 
 # IDE
 .idea/
